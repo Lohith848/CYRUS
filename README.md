@@ -3,7 +3,6 @@
 > Voice-controlled intelligence for your laptop. Say **"Nova"** to wake it up.
 
 **Website:** [lohva.in](https://lohva.in) &nbsp;·&nbsp;
----
 
 ## What is CYRUS ?
 
